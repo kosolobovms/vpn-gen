@@ -1,0 +1,17 @@
+{
+  "profiles": {
+    "split": {
+      "description": "MyVPN secure split-routing entry",
+      "ssh_user": "deploy",
+      "ssh_host": "CHANGE_ME_ENTRY_IP",
+      "ssh_key": "~/.ssh/vpn-gen_ed25519",
+      "interface": "wg-client",
+      "server_public_key": "CHANGE_ME_SERVER_PUBLIC_KEY",
+      "endpoint_host": "CHANGE_ME_ENTRY_IP",
+      "endpoint_port": 53774,
+      "network": "10.60.0.0/24",
+      "default_dns": "10.60.0.1",
+      "default_mtu": 1280
+    }
+  }
+}
